@@ -35,6 +35,7 @@ st.markdown(
     .status-card {
         border: 1px solid #dce5ef;
         background: white;
+        color: #1f2933;
         border-radius: 12px;
         padding: .8rem 1rem;
         margin: .6rem 0 1rem 0;
